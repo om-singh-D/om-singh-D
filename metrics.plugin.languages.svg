@@ -21,14 +21,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="237.7394885693474" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="237.7394885693474" y="0" width="162.46341593186196" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="400.2029045012094" y="0" width="36.505313335910465" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="436.70821783711983" y="0" width="16.897331066335123" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="453.6055489034549" y="0" width="2.5791797465588915" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="456.1847286500138" y="0" width="2.0667226353430417" height="8" fill="#336790"/>
-                    <rect mask="url(#languages-bar)" x="458.2514512853569" y="0" width="1.211400094264686" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="459.46285137962155" y="0" width="0.5371486203784054" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="237.10692269871464" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="237.10692269871464" y="0" width="162.03513733210048" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="399.1420600308151" y="0" width="37.59248884583181" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="436.7345488766469" y="0" width="16.852371455284946" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="453.5869203319319" y="0" width="2.5723171883372085" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="456.1592375202691" y="0" width="2.06122359851475" height="8" fill="#336790"/>
+                    <rect mask="url(#languages-bar)" x="458.2204611187839" y="0" width="1.208176858781492" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="459.42863797756536" y="0" width="0.5713620224346587" height="8" fill="#384d54"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -41,7 +41,7 @@
                             </div>
                             <small>
                                 <div>2.20 MB</div>
-                                <div>51.68%</div>
+                                <div>51.54%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -52,8 +52,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>337 kB</div>
-                                <div>7.94%</div>
+                                <div>348 kB</div>
+                                <div>8.17%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -91,7 +91,7 @@
                             </div>
                             <small>
                                 <div>1.50 MB</div>
-                                <div>35.32%</div>
+                                <div>35.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -103,7 +103,7 @@
                             </div>
                             <small>
                                 <div>156 kB</div>
-                                <div>3.67%</div>
+                                <div>3.66%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -126,7 +126,7 @@
                                 Dockerfile
                             </div>
                             <small>
-                                <div>4.96 kB</div>
+                                <div>5.29 kB</div>
                                 <div>0.12%</div>
                             </small>
                         </div>
